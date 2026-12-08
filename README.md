@@ -105,12 +105,12 @@ npm run dev
 
 Run the tests with `npm test` inside `backend/`. The API tests need `DATABASE_URL` and skip themselves without it.
 
-## Deploying your own copy
+## How it's deployed
 
-1. Create a free Postgres database on [Neon](https://neon.tech) and copy its connection string.
-2. On [Render](https://render.com), choose **New → Blueprint** and pick this repo. It reads `render.yaml`
-   and creates the API and the static site.
-3. Paste the Neon string when it asks for `DATABASE_URL`. Everything else is generated.
+- **Database:** a free Postgres database on [Neon](https://neon.tech).
+- **App:** [Render](https://render.com) reads `render.yaml` and creates two services, the API (Node web service)
+  and the React site (static site). The only value set by hand is `DATABASE_URL`; the JWT secret is generated.
+- **Deploys:** every push to `main` redeploys both services automatically, and GitHub Actions runs the tests.
 
 ## What I'd do next
 
@@ -128,4 +128,5 @@ Postgres taught me where each kind of database actually fits.
 
 ---
 
-Made by Shrinidhi S.K. See [LICENSE](LICENSE).
+Made by Shrinidhi S.K. The code is source-available: you're welcome to read it and run it locally to evaluate it,
+but not to reuse or redeploy it. See [LICENSE](LICENSE).

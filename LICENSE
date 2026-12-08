@@ -1,36 +1,31 @@
-Copyright (c) 2025 Shrinidhi S.K
-All rights reserved.
+SkillBridge — Source-Available License
 
-SKILLBRIDGE PLATFORM — PROPRIETARY LICENSE
+Copyright (c) 2025–2026 Shrinidhi S.K. All rights reserved.
 
-This software and its source code are the exclusive intellectual property of
-Shrinidhi S.K ("the Owner"). The following terms apply to anyone who accesses,
-views, or uses this software:
+This repository is published so that recruiters, reviewers and other developers
+can read the code and see how the project works. It is not open-source.
 
-PERMITTED:
-- You may view this code for personal learning and educational purposes.
-- You may fork this repository on GitHub for personal, non-commercial study only.
+You MAY, without asking:
+  - read and study the source code;
+  - clone or fork the repository and run it on your own computer to evaluate
+    or learn from it;
+  - quote short snippets in reviews, discussions or learning notes, with a
+    link back to this repository.
 
-NOT PERMITTED without prior written permission from the Owner:
-- You may NOT copy, reproduce, or redistribute this code or any part of it.
-- You may NOT use this code to build a competing or commercial product.
-- You may NOT remove or alter this copyright notice.
-- You may NOT deploy this application under a different name or brand.
-- You may NOT sell, sublicense, or transfer this software to any third party.
+You may NOT, without written permission from the copyright holder:
+  - copy, redistribute or republish this code, in whole or in substantial part;
+  - deploy it publicly or offer it as a service, under any name;
+  - use it in a commercial product or a product that competes with SkillBridge;
+  - sell, sublicense or transfer it;
+  - remove or change this notice.
 
-OWNERSHIP:
-- The name "SkillBridge", the platform design, and all source code are owned
-  by Shrinidhi S.K.
-- First published: April 2025
-- Live at: https://skillbridge-web.netlify.app
+The name "SkillBridge", the visual design and the source code belong to
+Shrinidhi S.K. Third-party libraries used by this project remain under their
+own licenses (see each package's license in node_modules).
 
-VIOLATIONS:
-Any unauthorized use of this software may result in legal action under the
-Indian Copyright Act, 1957 and applicable international copyright law.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
 
-For permissions or licensing inquiries, contact the owner via GitHub:
-https://github.com/shrinidhideepa8-cmd
-
----
-
-"I built this. It's mine." — Shrinidhi S.K, 2025
+Live app: https://skillbridge-web-ldyu.onrender.com
+Contact:  https://github.com/shrinidhideepa8-cmd
