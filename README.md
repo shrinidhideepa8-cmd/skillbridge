@@ -2,7 +2,7 @@
 
 **A freelance marketplace where the match score explains itself.**
 
-[Live app](LIVE_URL) · [How the scores work](docs/scoring.md) · [Architecture](docs/architecture.md) · [API](docs/api.md)
+[Live app](https://skillbridge-web-ldyu.onrender.com) · [How the scores work](docs/scoring.md) · [Architecture](docs/architecture.md) · [API](docs/api.md)
 
 ![SkillBridge home page](docs/screenshots/home.png)
 
@@ -44,7 +44,7 @@ are saved before they're delivered, and reply times feed into the trust score.
 
 ## Try it
 
-Open the [live app](LIVE_URL) and click **I'm hiring** or **I'm a freelancer** on the home page,
+Open the [live app](https://skillbridge-web-ldyu.onrender.com) and click **I'm hiring** or **I'm a freelancer** on the home page,
 or log in with:
 
 | Role | Email | Password |
