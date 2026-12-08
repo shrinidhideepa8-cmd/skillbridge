@@ -2,6 +2,7 @@
   "name": "skillbridge-api",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "REST + WebSocket API for SkillBridge",
   "type": "module",
   "main": "src/index.js",

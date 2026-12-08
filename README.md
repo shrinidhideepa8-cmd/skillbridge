@@ -112,6 +112,9 @@ Run the tests with `npm test` inside `backend/`. The API tests need `DATABASE_UR
   and the React site (static site). The only value set by hand is `DATABASE_URL`; the JWT secret is generated.
 - **Deploys:** every push to `main` redeploys both services automatically, and GitHub Actions runs the tests.
 
+To host your own copy, fork the repo, create a Neon database, then choose **New → Blueprint** on Render,
+pick your fork and paste the Neon connection string when asked for `DATABASE_URL`.
+
 ## What I'd do next
 
 - Learn the SkillMatch weights from which candidates clients actually hire.
@@ -128,5 +131,4 @@ Postgres taught me where each kind of database actually fits.
 
 ---
 
-Made by Shrinidhi S.K. The code is source-available: you're welcome to read it and run it locally to evaluate it,
-but not to reuse or redeploy it. See [LICENSE](LICENSE).
+Made by Shrinidhi S.K. Released under the [MIT License](LICENSE).

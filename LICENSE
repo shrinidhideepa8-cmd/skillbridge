@@ -1,31 +1,21 @@
-SkillBridge — Source-Available License
+MIT License
 
-Copyright (c) 2025–2026 Shrinidhi S.K. All rights reserved.
+Copyright (c) 2025-2026 Shrinidhi S.K
 
-This repository is published so that recruiters, reviewers and other developers
-can read the code and see how the project works. It is not open-source.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-You MAY, without asking:
-  - read and study the source code;
-  - clone or fork the repository and run it on your own computer to evaluate
-    or learn from it;
-  - quote short snippets in reviews, discussions or learning notes, with a
-    link back to this repository.
-
-You may NOT, without written permission from the copyright holder:
-  - copy, redistribute or republish this code, in whole or in substantial part;
-  - deploy it publicly or offer it as a service, under any name;
-  - use it in a commercial product or a product that competes with SkillBridge;
-  - sell, sublicense or transfer it;
-  - remove or change this notice.
-
-The name "SkillBridge", the visual design and the source code belong to
-Shrinidhi S.K. Third-party libraries used by this project remain under their
-own licenses (see each package's license in node_modules).
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
-DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
-
-Live app: https://skillbridge-web-ldyu.onrender.com
-Contact:  https://github.com/shrinidhideepa8-cmd
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
