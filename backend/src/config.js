@@ -17,7 +17,10 @@ export const config = {
     .split(',')
     .map((o) => o.trim())
     .filter(Boolean)
-    // Render's blueprint hands us a bare hostname ("skillbridge-web.onrender.com")
-    .map((o) => (/^https?:\/\//.test(o) ? o : `https://${o}`)),
+    // Render's blueprint hands us a bare hostname or service name
+    .map((o) => {
+      if (/^https?:\/\//.test(o)) return o;
+      return `https://${o.includes('.') ? o : `${o}.onrender.com`}`;
+    }),
   seedDemo: process.env.SEED_DEMO === 'true',
 };

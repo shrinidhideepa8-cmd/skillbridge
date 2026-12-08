@@ -1,6 +1,13 @@
-const raw = (import.meta.env.VITE_API_URL || 'http://localhost:4000').replace(/\/$/, '');
-// Render's blueprint passes a bare hostname, so add the scheme if it's missing
-export const API_URL = /^https?:\/\//.test(raw) ? raw : `https://${raw}`;
+// Render's blueprint passes a bare service name ("skillbridge-api-21du"),
+// so add the scheme and the public domain when they're missing.
+function toUrl(value) {
+  let v = value.replace(/\/$/, '');
+  if (/^https?:\/\//.test(v)) return v;
+  if (!v.includes('.')) v += '.onrender.com';
+  return `https://${v}`;
+}
+
+export const API_URL = toUrl(import.meta.env.VITE_API_URL || 'http://localhost:4000');
 
 const TOKEN_KEY = 'skillbridge.token';
 
